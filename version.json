@@ -1,10 +1,10 @@
 {
-  "latestVersion": "1.5",
+  "latestVersion": "1.6",
   "minVersion": "1.5",
-  "updateUrl": "https://apps.apple.com/",
+  "updateUrl": "https://apps.apple.com/app/id6834842619",
   "messages": {
-    "ru": "Добавлены новые расчёты, улучшен экран PRO и исправлены ошибки.",
-    "en": "Added new calculations, improved the PRO screen, and fixed bugs.",
-    "kk": "Жаңа есептеулер қосылды, PRO экраны жақсартылды және қателер түзетілді."
+    "ru": "Добавили автоматическое резервное копирование в iCloud. Включите его в настройках, чтобы сохранить данные и восстановить их на другом iPhone с тем же аккаунтом Apple.",
+    "en": "Added automatic iCloud backups. Turn them on in Settings to back up your data and restore it on another iPhone using the same Apple Account.",
+    "kk": "iCloud-та автоматты сақтық көшірме жасау мүмкіндігі қосылды. Деректерді сақтап, сол Apple аккаунтымен басқа iPhone құрылғысында қалпына келтіру үшін оны баптаулардан қосыңыз."
   }
 }
