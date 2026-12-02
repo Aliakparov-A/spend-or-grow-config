@@ -1,10 +1,10 @@
 {
-  "latestVersion": "1.6.2",
+  "latestVersion": "1.6.3",
   "minVersion": "1.5",
   "updateUrl": "https://apps.apple.com/app/id6834842619",
   "messages": {
-    "ru": "Исправлены мелкие ошибки.",
-    "en": "Fixed minor bugs.",
-    "kk": "Ұсақ қателер түзетілді."
+    "ru": "Обновлён интерфейс, улучшен бюджет, добавлены напоминания.",
+    "en": "Updated interface, improved budgeting, added reminders.",
+    "kk": "Интерфейс жаңартылды, бюджет жақсартылды, еске салғыштар қосылды."
   }
 }
