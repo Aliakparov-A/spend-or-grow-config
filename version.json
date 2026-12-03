@@ -1,10 +1,10 @@
 {
-  "latestVersion": "1.6.3",
+  "latestVersion": "1.6.4",
   "minVersion": "1.5",
   "updateUrl": "https://apps.apple.com/app/id6834842619",
   "messages": {
-    "ru": "Обновлён интерфейс, улучшен бюджет, добавлены напоминания.",
-    "en": "Updated interface, improved budgeting, added reminders.",
-    "kk": "Интерфейс жаңартылды, бюджет жақсартылды, еске салғыштар қосылды."
+    "ru": "Вернули плавающую кнопку добавления расходов, улучшили восстановление из iCloud и сохранение настроек вкладок.",
+    "en": "Restored the floating add-expense button and improved iCloud restore and tab settings.",
+    "kk": "Шығын қосу батырмасын экранның төменгі жағына қайтардық, iCloud-тан қалпына келтіруді және қойынды баптауларын сақтауды жақсарттық."
   }
 }
